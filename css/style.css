@@ -1,0 +1,681 @@
+:root{
+--one:white;
+--two:black;
+--three:rgb(62, 136, 240);
+--four:rgb(240, 238, 238);
+--five:rgb(208, 218, 219);
+
+}
+*{
+    margin: 0;
+    padding: 0;
+     font-family: "DM Sans", sans-serif;
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background:var(--three);
+    z-index: 100;
+    padding: 10px;
+}
+
+.navbar{
+    padding: 5px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+.logo{
+    font-size: 25px;
+    font-weight: 700;
+}
+.menu-btn i{
+    font-size: 30px;
+}
+.menu-btn a{
+    list-style:none;
+    color: var(--two);
+}
+.nav{
+    display: none;
+}
+.nav-item li{
+    list-style: none;
+    /* color: var(--two); */
+}
+ .nav-item li a{
+    text-decoration: none;
+    color: var(--two);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 2;
+}
+.nav-item li :hover{
+   color: rgb(235, 130, 2);
+}
+.mview{
+    width: 100%;
+    position: absolute;
+    top: -200px;
+    left: 0;
+    background: #5e98f0;
+    opacity: 0;
+
+    transition: all 0.5s ease;
+}
+
+.mview.show{
+    top: 70px;
+    opacity: 1;
+}
+
+
+.sky{
+    width: 90%;
+    margin: 1rem 5%;
+    height: 60rem;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIpsSrHTIo6W_Kso7eZtsSoFUldcf-H-E0cQ&s);
+    background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 3rem;
+  text-align: center;
+  margin-top: 85px;
+}
+.sky h6{
+    font-weight: 600;
+    padding-top: 4rem;
+}
+.sky h2{
+    font-size: 4.2rem;
+    font-weight: 600;
+    margin: auto 1.2rem;
+}
+.sky button{
+     width: 10rem;
+    height: 3.2rem;
+    color: var(--one);
+    background: var(--three);
+    border-radius: 2rem;
+    border: 0;
+}
+
+.play{
+     width: 3rem;
+    height: 3rem;
+    background:var(--one);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2.5rem;
+}
+.touch{
+   display: flex;
+   justify-content: center;
+   gap:1rem;
+   margin: 2rem auto;
+}
+.bus img{
+    width: 100%;
+}
+
+
+
+.destination{
+    width: 90%;
+    margin: 4rem 5%;
+}
+.destination h3{
+   font-size: 2.3rem;
+   font-weight: 700;
+}
+.para{
+    opacity: 0.8;
+}
+.temple img{
+    width: 100%;
+    border-radius: 1.4rem;
+    margin-bottom: 1rem;
+    box-shadow: 8px 8px 30px rgb(188, 188, 188);
+}
+.cap{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.place{
+ width: 70%;
+ margin-left: 1rem;
+}
+.place p{
+    opacity: 0.7;
+}
+.star{
+  width: 20%;
+  height: 1.8rem;
+  color: var(--one);
+  background: var(--three);
+  border-radius: 1rem;
+  display: flex;
+  justify-content:center;
+  gap:5px;
+  align-items: center;
+}
+.place h5{
+  font-weight:bold;
+}
+
+
+
+
+.travel{
+    width: 90%;
+    margin: auto 5%;
+}
+.travel h3{
+   font-size: 2.3rem;
+   font-weight: 700;
+   text-align: center;
+}
+.para-para{
+  opacity: 0.6;
+  text-align: center;
+}
+.process{
+    width: 100%;
+    height: 25vh;
+    margin-top: 4rem;
+    /* padding-left: 2rem; */
+    background: var(--four);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+     border-end-start-radius: 20px;
+     border-start-end-radius: 20px;
+}
+.process i{
+  font-size: 2rem;
+  color: var(--three);
+  padding-left: 2rem;
+}
+.process h5{
+   padding-left: 2rem;
+}
+.sub-process{
+    background-color: var(--three);
+     width: 100%;
+      height: 200px;
+     border-end-start-radius: 20px;
+     border-end-end-radius: 20px;
+     padding: 2rem;
+     position:relative;
+     /* top: -px; */
+     display: flex;
+     flex-direction: column;
+     display: none;
+     /* overflow: hidden; */
+}
+.process:hover .sub-process{
+    display: flex;
+}
+.abd{
+   width: 3rem;
+    height: 3rem;
+     border: 2px solid white;
+     border-radius: 50%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+.sub-process i{
+    color: var(--one);
+    font-size: 1.5rem;
+    padding-left: 0;
+    
+}
+.sub-process h5{
+    color: var(--one);
+    padding-left:0;
+    padding: 10px 0;
+} 
+
+
+
+.short-img{
+    width: 90%;
+    margin: 7rem 5%;
+}
+.jay{
+    margin-bottom: 2rem;
+}
+.jay img{
+  width: 100%;
+   box-shadow: 8px 8px 30px rgb(188, 188, 188);
+}
+.jay-head h1{
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+.jay-head p{
+  text-align: start;
+}
+.ride{
+   width: 100%;
+    height: 4rem;
+    margin-top: 3rem;
+    background: url("https://themewagon.github.io/BusTraveller/img/showcase2.jpeg");
+     background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ font-weight: 800;
+ border-radius: 1rem;
+}
+.ride i{
+    font-size: 1.2rem;
+
+}
+.book-now{
+    text-decoration: none;
+    color: var(--two);
+
+}
+
+
+
+
+
+.main{
+    width:90%;
+    margin: 5rem 5%;
+}
+
+.year{
+    width:100%;
+    height: 19vh;
+    margin-bottom: 2rem;
+    background: var(--four);
+    color: var(--three);
+    border-radius: 1rem;
+     box-shadow: 10px 10px 15px rgb(188, 188, 188);
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+}
+.year span{
+    font-size: 4.5rem;
+    font-weight: 600;
+}
+.main h1{
+     font-size: 2.2rem;
+    font-weight: 700;
+    margin-top: 5rem;
+    text-align: center;
+}
+.para{
+    opacity: 0.6;
+}
+
+.subcover{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon{
+    width: 3.5rem;
+    height: 3.5rem;
+    background: var(--five);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.icon i{
+    color: var(--three);
+    font-size: larger;
+}
+.discover{
+    width: 100%;
+    /* height: 35vh; */
+    text-align: center;
+    margin-top: 3rem;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-evenly;
+}
+.discover:hover{
+    box-shadow: 5px 5px 60px rgb(188, 188, 188);
+}
+.discover h5{
+    font-weight: bolder;
+}
+
+
+
+.footer{
+    width: 100%;
+    background: var(--four);
+    padding: 4rem 0;
+}
+.large{
+    width: 90%;
+    margin: auto 5%;
+}
+.one h2{
+      font-weight: 700;
+    font-size: 1.7rem;
+    margin-bottom: 2rem;
+}
+.one p{
+    opacity: 0.7;
+}
+.account{
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 2rem;
+  background: var(--three);
+  color: var(--one);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: larger;
+}
+.media{
+    display: flex;
+    gap:15px
+}
+.one, .two, .three, .four{
+    margin-bottom: 3rem;
+}
+
+.two h4, .three h4, .four h4{
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+.two span a{
+    text-decoration: none;
+    color: var(--two);
+    opacity: 0.6;
+    line-height: 2;
+}
+.two a:hover{
+    color: var(--three);
+}
+.three p{
+    opacity: 0.6;
+}
+.four input{
+    width: 100%;
+    height: 2.7rem;
+    padding-left: 5%;
+    border-radius: 5px;
+}
+.four button{
+    width: 100%;
+    height: 2.7rem;
+     border-radius: 5px;
+     background: var(--three);
+     color: var(--one);
+     border: 0;
+}
+
+.pppp a{
+    text-decoration: none;
+    color: rgb(23, 23, 155);
+}
+.Copyright{
+    margin-top: 30px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+@media (min-width:768px){
+     .menu-btn{
+        width: 30%;
+        display: none;
+    }
+    .nav-right{
+        width: 70%;
+    }
+    .nav{
+        display: flex;
+        justify-content: end;
+        align-items: center;
+    }
+    .nav-links {
+        display: flex;
+        justify-content:space-between;
+        align-items: center;
+    }
+    .nav-links li{
+        margin-right: 15px;
+        margin-top: 10px;
+       list-style: none;
+    }
+    .nav-links li :hover{
+        color: rgb(140, 68, 0);
+    }
+      .nav-links li a{
+       text-decoration: none;
+       color: var(--two);
+       font-size: 20px;
+       font-weight: 500;
+    }
+   .logo{
+    font-size: 35px;
+    font-weight: 700;
+    }
+    .collapse{
+        display: flex;
+        justify-content: end;
+    }
+    .list{
+        list-style: none;
+        width: 55%;
+        display: flex;
+        justify-content: space-evenly;
+         
+    }
+    .list li a{
+        text-decoration: none;
+        color: var(--two);
+        font-weight: 600;
+    }
+
+
+
+
+
+
+
+.sky{
+     margin: auto;
+     display: flex;
+     padding-top: 4rem;
+     height: 50rem;
+     margin-top: 100px;
+    }
+    .journey{
+        width: 43%;
+        padding-right: 4rem;
+        text-align: start;
+        margin-left: 1rem;
+    }
+    .journey h2 {
+       text-align: start;
+       margin: 0;
+    }
+    .touch{
+       justify-content: start;
+    }
+    .bus{
+        width: 57%;
+    }
+    .bus img{
+       height: 700px;
+       /* width: 400px; */
+    }
+
+
+    .temp-info{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .temple{
+        width: 49%;
+    }
+    .booking{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .process{
+        width: 49%;
+    }
+    .short-img{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 7rem auto;
+    }
+    .jay {
+        width: 45%;
+    }
+    .jay-head{
+        width: 52%;
+    }
+    .rating{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .year{
+        width: 49%;
+    }
+    .culture{
+        width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .discover{
+        width: 46%;
+    }
+    .large{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+        
+    }
+    .one, .two, .three, .four{
+        width: 46%;
+    }
+   
+   
+}
+
+
+
+
+
+@media (min-width:992px){
+    .navbar{
+       padding:0 40px;
+    }
+       .nav-links li{
+        margin-right: 40px;
+    }
+.cc{
+    width: 140px;
+    /* margin-left: 40px; */
+    border-radius: 30px;
+}
+.bbb{
+    margin-top: 10px;
+    padding: 5px 15px;
+     border-radius: 30px;
+    background-color: aqua;
+
+}
+
+    
+    .sky{
+        height: 45rem;
+    }
+    .temple, .process, .year{
+        width: 32%;
+    }
+    .jay{
+        margin: 0;
+        width: 36%;
+    }
+    .jay-head{
+        width:60%;
+    }
+    .discover{
+        width: 30%;
+    }
+   .one, .two, .three, .four{
+        width: 23%;
+    }
+    .half{
+        width: 60%;
+        margin: 0 auto;
+    }
+}
+
+
+@media (min-width:1200px){
+     .sky{
+        margin-bottom: 40px;
+    }
+    .bb{
+         margin-left: 250px;
+    }
+    .all, .travel, .short-img, .rating{
+        padding: 120px 0 40px;
+    }
+    .footer{
+        margin-top: 120px;
+    }
+}
+
+
+
+
+
+
+@media (min-width:1400px){
+
+     .navbar{
+       padding:0 50px;
+    }
+       .nav-links li{
+        margin-right: 50px;
+    }
+
+    .abc{
+        width: 80%;
+        margin: 0 auto;
+    }
+    
+}
